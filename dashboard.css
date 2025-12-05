@@ -1,0 +1,471 @@
+main.container {
+    padding: 20px 0;
+}
+
+.hero-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    padding: 60px 0;
+    margin-bottom: 30px;
+}
+
+.hero-content {
+    text-align: left;
+}
+
+.hero-content h1 {
+    font-size: 2.8rem;
+    font-weight: 800;
+    color: var(--heading-color);
+    margin-bottom: 16px;
+    line-height: 1.2;
+}
+
+.hero-subtitle {
+    font-size: 1.4rem;
+    color: var(--text-color);
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.hero-description {
+    font-size: 1.05rem;
+    color: var(--text-color);
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.hero-right {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-illustration {
+    width: 100%;
+    max-width: 380px;
+    height: auto;
+    border-radius: 16px;
+    filter: drop-shadow(0 10px 30px rgba(0, 0, 0, 0.12));
+    object-fit: contain;
+}
+
+.stats-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 50px;
+}
+
+.stat-box {
+    background: var(--card-bg);
+    border-radius: 20px;
+    padding: 32px 24px;
+    text-align: center;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border-color);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stat-box:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.stat-box h3 {
+    font-size: 0.95rem;
+    color: var(--text-color);
+    font-weight: 600;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.stat-value {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--heading-color);
+}
+
+.points-decoration {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin: 16px 0;
+}
+
+.decoration-star {
+    color: var(--primary-color);
+    opacity: 0.7;
+    transition: all 0.3s ease;
+    animation: twinkle 2s ease-in-out infinite;
+}
+
+.decoration-star:nth-child(3) {
+    animation-delay: 0.5s;
+}
+
+@keyframes twinkle {
+    0%, 100% {
+        opacity: 0.5;
+        transform: scale(1);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.1);
+    }
+}
+
+.points-label {
+    font-size: 0.85rem;
+    color: var(--text-color);
+    opacity: 0.75;
+    text-align: center;
+    margin-top: 8px;
+    letter-spacing: 0.5px;
+}
+
+.user-level {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.level-badge {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    background: linear-gradient(135deg, rgba(47, 183, 218, 0.1), rgba(124, 231, 214, 0.1));
+    padding: 12px 16px;
+    border-radius: 8px;
+    border: 2px solid var(--primary-color);
+}
+
+.level-number {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--heading-color);
+}
+
+.level-progress {
+    margin-top: 16px;
+    text-align: left;
+}
+
+.progress-track {
+    width: 100%;
+    height: 8px;
+    background: var(--bg-color);
+    border-radius: 4px;
+    overflow: hidden;
+    margin-bottom: 8px;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--primary-color), #7CE7D6);
+    border-radius: 4px;
+    transition: width 0.4s ease;
+}
+
+.progress-text {
+    font-size: 0.85rem;
+    color: var(--text-color);
+    opacity: 0.8;
+    text-align: center;
+}
+
+
+.tips-section {
+    background: var(--card-bg);
+    border-radius: 20px;
+    padding: 40px;
+    margin-bottom: 50px;
+    border: 1px solid var(--border-color);
+}
+
+.tips-section h2 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--heading-color);
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.accordion-item {
+    margin-bottom: 16px;
+    background: var(--card-bg);
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.accordion-item.active {
+    border-color: var(--primary-color);
+    box-shadow: 0 4px 12px rgba(124, 231, 214, 0.15);
+}
+
+.accordion-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 16px 20px;
+    background: var(--card-bg);
+    border: none;
+    cursor: pointer;
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--heading-color);
+    transition: all 0.2s ease;
+}
+
+.accordion-header:hover {
+    background: var(--bg-color);
+}
+
+.accordion-item.active .accordion-header {
+    background: var(--bg-color);
+    color: var(--primary-color);
+}
+
+.accordion-icon {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+    transition: all 0.3s ease;
+    font-weight: 300;
+}
+
+.accordion-content p {
+    color: var(--heading-color);
+    font-size: 0.95rem;
+    line-height: 1.7;
+    font-weight: 600;
+}
+
+:root.dark-mode .accordion-content p {
+    color: #E8F4F8;
+}
+
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+    padding: 0 20px;
+}
+
+.accordion-item.active .accordion-content {
+    max-height: 800px;
+    padding: 0 20px 20px 20px;
+}
+
+.welcome-intro {
+    margin-bottom: 40px;
+}
+
+.welcome-intro h2 {
+    margin-bottom: 10px;
+    color: var(--heading-color);
+    font-size: 1.6rem;
+}
+
+.welcome-intro .app-description {
+    font-size: 1.05rem;
+    color: var(--text-color);
+    line-height: 1.8;
+}
+
+.mood-tracker {
+    background-color: var(--card-bg);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.mood-tracker h2 {
+    margin-bottom: 10px;
+    color: var(--heading-color);
+}
+
+.mood-tracker p {
+    margin-bottom: 20px;
+    color: var(--text-color);
+    opacity: 0.8;
+}
+
+.mood-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.mood-btn {
+    background-color: #FFFFFF;
+    color: #1A2E46;
+    border: 2px solid #E2E8F0;
+    border-radius: 8px;
+    padding: 10px 15px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.mood-btn:hover:not(:disabled) {
+    background-color: #DFF7FB;
+    color: var(--primary-color);
+    border-color: var(--primary-color);
+    transform: scale(1.05);
+}
+
+.mood-btn.active {
+    background-color: var(--primary-color);
+    color: white;
+    border-color: var(--primary-color);
+}
+
+.mood-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+:root.dark-mode .mood-btn {
+    background-color: var(--card-bg);
+    color: var(--text-color);
+    border-color: var(--border-color);
+}
+
+:root.dark-mode .mood-btn:hover:not(:disabled) {
+    background-color: #232936;
+}
+
+.info-message {
+    margin-top: 12px;
+    font-size: 0.9rem;
+    color: var(--text-color);
+    opacity: 0.7;
+}
+
+.task-list {
+    margin-bottom: 40px;
+}
+
+.task-list h2 {
+    color: var(--heading-color); 
+    margin-bottom: 5px;
+}
+
+.task-list > p {
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+    color: var(--text-color); 
+    opacity: 0.8;
+}
+
+.task-card {
+    background: var(--card-bg); 
+    border-radius: 8px; 
+    box-shadow: var(--shadow);
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    transition: all 0.3s ease;
+}
+
+.task-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+.task-card input[type="checkbox"] {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.task-card label {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    cursor: pointer;
+    font-size: 1.1rem;
+    color: var(--text-color);
+}
+
+.task-card label::before {
+    content: '';
+    width: 24px;
+    height: 24px;
+    border: 2px solid var(--primary-color);
+    border-radius: 50%;
+    margin-right: 20px;
+    transition: all 0.2s ease;
+    background-color: var(--bg-color); 
+    flex-shrink: 0; 
+}
+
+.task-card input[type="checkbox"]:checked + label::before {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    content: '\2713'; 
+    color: var(--card-bg); 
+    text-align: center;
+    line-height: 24px;
+    font-weight: 900;
+}
+
+.task-card input[type="checkbox"]:checked + label {
+    text-decoration: line-through;
+    color: var(--text-color);
+    opacity: 0.5;
+}
+
+.task-card label span {
+    font-weight: 700;
+    color: var(--secondary-color);
+    background: #FFF8E1;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    flex-shrink: 0;
+}
+
+.task-card input[type="checkbox"]:checked + label span {
+    background: var(--bg-color);
+    color: var(--text-color);
+    opacity: 0.5;
+}
+
+@media (max-width: 768px) {
+    .hero-section {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 40px 0;
+    }
+
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1.1rem;
+    }
+
+    .stats-section {
+        grid-template-columns: 1fr;
+    }
+
+    .tips-section {
+        padding: 24px;
+    }
+}

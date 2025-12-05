@@ -1,0 +1,51 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Komunitas - Health Buddy</title>
+    <link rel="stylesheet" href="./global.css">
+    <link rel="stylesheet" href="./community.css">
+</head>
+<body>
+    <div id="navbar-placeholder"></div>
+    <main class="container">
+        <section class="community-page">
+            <h1>Forum Komunitas Health Buddy</h1>
+            <p class="section-subtitle">Diskusi, berbagi pengalaman, dan saling mendukung sesama pengguna.</p>
+            <div class="forum-container">
+                <div class="forum-posts" id="forum-posts">
+
+                </div>
+                <div class="forum-form">
+                    <h2>Buat Post Baru</h2>
+                    <form id="new-post-form">
+                        <div class="form-group">
+                            <label for="post-category">Kategori (Opsional)</label>
+                            <select id="post-category" class="category-select">
+                                <option value="">Pilih Kategori</option>
+                                <option value="mental">Kesehatan Mental</option>
+                                <option value="healthy">Tugas Sehat</option>
+                                <option value="achievement">Pencapaian</option>
+                                <option value="qa">Tanya Jawab</option>
+                                <option value="calm">Ruang Tenang</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="post-content" rows="3" placeholder="Tulis pengalaman, pertanyaan, atau motivasi..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Kirim</button>
+                    </form>
+                    <p class="community-rules">
+                        <a href="#community-rules" style="color: var(--primary-color); text-decoration: none;">📋 Aturan Komunitas</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <div id="footer-placeholder"></div>
+    <script src="./api.js"></script>
+    <script src="./app.js"></script>
+</body>
+</html>
+

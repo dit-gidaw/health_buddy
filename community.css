@@ -1,0 +1,218 @@
+.community-page {
+    padding: 40px 0;
+}
+
+.community-page h1 {
+    font-size: 2.5rem;
+    color: var(--heading-color);
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: var(--text-color);
+    font-size: 1.1rem;
+    margin-bottom: 40px;
+    opacity: 0.8;
+}
+
+.forum-container {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+    margin-top: 32px;
+}
+
+.forum-posts {
+    flex: 2;
+    background: var(--card-bg);
+    border: 2px solid var(--border-color);
+    border-radius: 12px;
+    padding: 24px;
+    min-height: 320px;
+    box-shadow: var(--shadow);
+}
+
+.forum-form {
+    flex: 1;
+    background: var(--card-bg);
+    border: 2px solid var(--border-color);
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: var(--shadow);
+}
+
+.forum-form h2 {
+    font-size: 1.2rem;
+    margin-bottom: 16px;
+    color: var(--heading-color);
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var(--heading-color);
+    font-size: 0.95rem;
+}
+
+.category-select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    background: var(--card-bg);
+    color: var(--text-color);
+    font-size: 0.95rem;
+    cursor: pointer;
+}
+
+.category-select:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(47, 183, 218, 0.1);
+}
+
+#new-post-form textarea {
+    width: 100%;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    padding: 12px;
+    font-size: 1rem;
+    margin-bottom: 12px;
+    resize: vertical;
+    background: var(--card-bg);
+    color: var(--text-color);
+}
+
+#new-post-form textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(47, 183, 218, 0.1);
+}
+
+#new-post-form button {
+    width: 100%;
+}
+
+.community-rules {
+    margin-top: 12px;
+    font-size: 0.85rem;
+    text-align: center;
+}
+
+.forum-post {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 18px;
+    box-shadow: 0 2px 8px rgba(47,183,218,0.07);
+    transition: all 0.2s ease;
+}
+
+.forum-post:hover {
+    box-shadow: 0 4px 16px rgba(47,183,218,0.12);
+    border-color: var(--primary-color);
+}
+
+.post-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 12px;
+    gap: 12px;
+}
+
+.post-info {
+    flex: 1;
+}
+
+.post-author-level {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 6px;
+}
+
+.post-author {
+    font-weight: 700;
+    color: var(--primary-color);
+    font-size: 1rem;
+}
+
+.post-level {
+    font-size: 0.85rem;
+    color: var(--text-color);
+    background: rgba(47, 183, 218, 0.1);
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+.post-date {
+    font-size: 0.8rem;
+    color: var(--text-color);
+    opacity: 0.6;
+}
+
+.post-category {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 6px;
+    color: white;
+    font-size: 0.8rem;
+    font-weight: 600;
+    white-space: nowrap;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.post-content {
+    font-size: 0.95rem;
+    color: var(--text-color);
+    line-height: 1.6;
+    margin-bottom: 12px;
+    word-wrap: break-word;
+}
+
+.post-engagement {
+    display: flex;
+    gap: 20px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border-color);
+    justify-content: flex-end;
+}
+
+.engagement-stat {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.85rem;
+    color: var(--text-color);
+    opacity: 0.75;
+}
+
+.stat-icon {
+    font-size: 1rem;
+}
+
+.stat-count {
+    font-weight: 600;
+}
+
+@media (max-width: 900px) {
+    .forum-container {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .forum-posts, .forum-form {
+        width: 100%;
+        min-height: 0;
+    }
+}

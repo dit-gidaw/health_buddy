@@ -1,0 +1,21 @@
+{
+  "users": [
+    {
+      "id": "fDiBVVtVtKnHQjOaMpB0t",
+      "username": "raditya",
+      "password": "$2a$10$D/uzVMd/u5e635JIMMfxteB6dsCHobIe.kUdttoxzYmN//ZyV/AYu",
+      "totalPoints": 0,
+      "points": 0,
+      "streak": 2,
+      "maxStreak": 0,
+      "lastLoginDate": "2025-12-05",
+      "joinDate": "2025-12-04T23:38:58.615Z",
+      "bio": "",
+      "email": "",
+      "moodCount": 0,
+      "tasksCompleted": 0,
+      "breathingCount": 0,
+      "postsCount": 0
+    }
+  ]
+}

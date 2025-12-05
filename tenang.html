@@ -1,0 +1,97 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ruang Tenang - Health Buddy</title>
+    <link rel="stylesheet" href="./global.css">
+    <link rel="stylesheet" href="./tenang.css">
+</head>
+<body>
+    <div id="navbar-placeholder"></div>
+
+    <main class="container calm-room">
+        <h1>Ruang Tenang</h1>
+        <p class="subtitle">Ambil waktu sejenak untuk rileks dan menenangkan pikiranmu dengan latihan pernapasan dan audio relaksasi.</p>
+
+        <!-- BREATHING TECHNIQUES SELECTION -->
+        <section class="calm-card">
+            <h2>Pilih Teknik Pernapasan</h2>
+            <p>Pilih teknik pernapasan yang sesuai dengan kebutuhan Anda:</p>
+            
+            <div class="breathing-techniques">
+                <button class="technique-btn active" data-technique="box" data-name="4-4-4 Box Breathing" data-cycles="3">
+                    <span class="tech-icon">📦</span>
+                    <span class="tech-name">4-4-4 Box Breathing</span>
+                    <span class="tech-desc">Untuk keseimbangan pikiran</span>
+                </button>
+                
+                <button class="technique-btn" data-technique="sleep" data-name="4-7-8 Pernapasan Tidur" data-cycles="4">
+                    <span class="tech-icon">😴</span>
+                    <span class="tech-name">4-7-8 Pernapasan Tidur</span>
+                    <span class="tech-desc">Untuk tidur berkualitas</span>
+                </button>
+                
+                <button class="technique-btn" data-technique="energy" data-name="Pernapasan Energi" data-cycles="5">
+                    <span class="tech-icon">⚡</span>
+                    <span class="tech-name">Pernapasan Energi</span>
+                    <span class="tech-desc">Untuk energi dan semangat</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- BREATHING EXERCISE -->
+        <section class="calm-card">
+            <div class="breathing-header">
+                <h2 id="breathing-technique-title">Latihan Pernapasan</h2>
+                <div class="breathing-timer" id="breathing-timer">0:00</div>
+            </div>
+
+            <p id="breathing-description">Teknik pernapasan kotak ini dirancang untuk menenangkan pikiran dan mengurangi stres. Ikuti visualisasi lingkaran di bawah.</p>
+
+            <div class="breathing-container">
+                <div class="breathing-visual" id="breathing-visual">
+                    <span id="breathing-text">Siap Mulai</span>
+                </div>
+                <div class="breathing-stats">
+                    <div class="stat"><span id="cycle-count">0</span> / <span id="total-cycles">3</span> Siklus</div>
+                    <div class="stat">Durasi: <span id="breathing-duration">3-5</span> menit</div>
+                </div>
+            </div>
+
+            <div class="breathing-controls">
+                <button id="start-breathing-btn" class="btn btn-primary">Mulai Latihan</button>
+                <button id="stop-breathing-btn" class="btn btn-secondary" style="display: none;">Berhenti</button>
+            </div>
+
+            <div id="breathing-reward" class="breathing-reward" style="display: none;">
+                <div class="reward-message">
+                    <h3>Latihan Selesai!</h3>
+                    <p id="reward-text"></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="calm-card">
+            <h2>🎵 Audio Relaksasi</h2>
+            <p>Dengarkan suara alam yang menenangkan untuk meditasi, fokus, atau tidur berkualitas. Gunakan selama 15-30 menit untuk efek terbaik.</p>
+
+            <div class="audio-player-container">
+                <audio id="background-audio" controls crossorigin="anonymous">
+                    <source src="assets/tenang.mp3" type="audio/mpeg">
+                    Browser Anda tidak mendukung elemen audio.
+                </audio>
+                <p id="audio-error-msg" style="color: #D32F2F; margin-top: 10px; display: none; font-size: 0.95rem;">
+                    âš ï¸ File audio tidak ditemukan. Pastikan file <code>assets/tenang.mp3</code> ada di folder aplikasi.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <div id="footer-placeholder"></div>
+    <script src="./api.js"></script>
+    <script src="./app.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,102 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Health Buddy</title>
+    <link rel="stylesheet" href="./global.css">
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+
+    <div class="auth-wrapper">
+        <div class="auth-card">
+            <aside class="auth-hero">
+                <div class="hero-content">
+                    <h1>Health Buddy</h1>
+                    <p class="tag">Tempat untuk mencapai kesejahteraan fisik dan mental Anda.</p>
+                    <div class="hero-benefits">
+                        <ul>
+                            <li>Melacak Kemajuan Mental & Fisik Anda</li>
+                            <li>Mendapat Insight Kesehatan Harian</li>
+                            <li>Mencapai Keseimbangan Hidup</li>
+                        </ul>
+                    </div>
+
+                    <img src="./assets/baymax-login.png" alt="Health Buddy Illustration" class="hero-illustration">
+
+                    <p class="hero-note">Masuk untuk melacak mood, tugas harian, dan raih poin positif!</p>
+                </div>
+                <div class="blobs" aria-hidden>
+                    <span class="blob b1"></span>
+                    <span class="blob b2"></span>
+                </div>
+            </aside>
+
+            <main class="auth-panel">
+                <div class="glass-card">
+                    <form id="login-form" class="auth-form">
+                        <div class="form-header">
+                            <div class="brand">
+                                <img src="./assets/logo.png" alt="Health Buddy logo" class="logo-image">
+                            </div>
+                            <h2>Masuk ke Health Buddy</h2>
+                        </div>
+                        <p id="login-error" class="error-message"></p>
+
+                        <div class="input-group">
+                            <label for="login-username">Username</label>
+                            <input type="text" id="login-username" required>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="login-password">Password</label>
+                            <input type="password" id="login-password" required>
+                        </div>
+
+                        <button type="submit" class="btn primary">Masuk</button>
+
+                        <div class="social-divider"></div>
+                        <div class="social-row">
+                            <small>atau masuk dengan</small>
+                            <div class="social-btns">
+                                <a class="btn social oauth" href="/auth/google" data-provider="google" aria-label="Sign in with Google">Google</a>
+                                <a class="btn social oauth" href="/auth/apple" data-provider="apple" aria-label="Sign in with Apple">Apple</a>
+                            </div>
+                        </div>
+
+                        <p class="form-toggle">Belum punya akun? <a href="#" id="show-register">Daftar di sini</a></p>
+                    </form>
+
+                    <form id="register-form" class="auth-form" style="display: none;">
+                        <div class="form-header">
+                            <div class="brand">
+                                <img src="./assets/logo.png" alt="Health Buddy logo" class="logo-image">
+                            </div>
+                            <h2>Daftar Akun Baru</h2>
+                        </div>
+                        <p id="register-error" class="error-message"></p>
+
+                        <div class="input-group">
+                            <label for="register-username">Username</label>
+                            <input type="text" id="register-username" required>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="register-password">Password</label>
+                            <input type="password" id="register-password" required>
+                        </div>
+
+                        <button type="submit" class="btn primary">Daftar</button>
+                        <p class="form-toggle">Sudah punya akun? <a href="#" id="show-login">Masuk di sini</a></p>
+                    </form>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="./api.js"></script>
+    <script src="./app.js"></script>
+</body>
+</html>
+

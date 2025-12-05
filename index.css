@@ -1,0 +1,332 @@
+.auth-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.auth-card {
+    display: flex;
+    width: 100%;
+    max-width: 1000px;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+}
+
+:root.dark-mode .auth-card {
+    background: var(--card-bg);
+}
+
+.auth-hero {
+    flex: 1;
+    background: linear-gradient(135deg, #CDB4DB 0%, #A8DADC 100%);
+    padding: 40px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.hero-content .tag {
+    font-size: 1.1rem;
+    opacity: 0.95;
+    margin-bottom: 24px;
+    font-weight: 500;
+}
+
+.hero-benefits {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    padding: 16px 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.hero-benefits ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: left;
+}
+
+.hero-benefits li {
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+    opacity: 0.9;
+    padding-left: 24px;
+    position: relative;
+}
+
+.hero-benefits li:last-child {
+    margin-bottom: 0;
+}
+
+.hero-benefits li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.hero-illustration {
+    width: 100%;
+    max-width: 220px;
+    height: auto;
+    margin: 20px 0;
+    border-radius: 0; /* remove rounded background box */
+    object-fit: contain; /* keep full illustration visible */
+    box-shadow: none; /* remove shadow that creates a boxed appearance */
+    background: transparent; /* ensure no CSS background behind image */
+}
+
+.hero-note {
+    font-size: 1rem;
+    opacity: 0.85;
+    margin-top: 20px;
+}
+
+.blobs {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.blob {
+    position: absolute;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+}
+
+.blob.b1 {
+    width: 300px;
+    height: 300px;
+    top: -150px;
+    right: -100px;
+}
+
+.blob.b2 {
+    width: 200px;
+    height: 200px;
+    bottom: -50px;
+    left: -100px;
+}
+
+.auth-panel {
+    flex: 1;
+    padding: 60px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.glass-card {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 40px;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+}
+
+:root.dark-mode .glass-card {
+    background: rgba(42, 48, 60, 0.95);
+    border-color: rgba(124, 231, 214, 0.15);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+.auth-form {
+    width: 100%;
+}
+
+.form-header {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.brand {
+    margin-bottom: 16px;
+}
+
+.logo-image {
+    width: 130px;
+    height: 130px;
+    object-fit: contain;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.form-header h2 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--heading-color);
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.error-message {
+    color: #C92A2A;
+    font-size: 0.9rem;
+    margin-bottom: 16px;
+    padding: 12px 14px;
+    background: rgba(255, 107, 107, 0.12);
+    border-left: 3px solid #FF6B6B;
+    border-radius: 6px;
+    display: none;
+    font-weight: 500;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: var(--heading-color);
+    text-shadow: 0 1px 1px rgba(0, 0, 0, 0.02);
+}
+
+.input-group input {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    font-size: 1rem;
+    background: var(--card-bg);
+    color: var(--text-color);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.input-group input::placeholder {
+    color: var(--text-color);
+    opacity: 0.6;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(47, 183, 218, 0.15);
+}
+
+.auth-form .btn {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.social-row {
+    text-align: center;
+    margin: 24px 0;
+}
+
+.social-row small {
+    display: block;
+    color: var(--text-color);
+    opacity: 0.75;
+    margin-bottom: 12px;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.social-divider {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--border-color), transparent);
+    margin: 24px 0;
+}
+
+.social-btns {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+}
+
+.form-toggle {
+    text-align: center;
+    font-size: 0.9rem;
+    color: var(--text-color);
+    font-weight: 500;
+}
+
+.form-toggle a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 700;
+    transition: all 0.2s ease;
+}
+
+.form-toggle a:hover {
+    text-decoration: underline;
+    opacity: 0.8;
+}
+
+@media (max-width: 900px) {
+    .auth-card {
+        flex-direction: column;
+    }
+
+    .auth-hero {
+        padding: 40px 30px;
+        min-height: 300px;
+    }
+
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .auth-panel {
+        padding: 40px 30px;
+    }
+
+    .glass-card {
+        padding: 24px;
+    }
+}
+
+@media (max-width: 600px) {
+    .auth-wrapper {
+        padding: 12px;
+    }
+
+    .auth-hero {
+        padding: 30px 20px;
+    }
+
+    .auth-panel {
+        padding: 30px 20px;
+    }
+
+    .glass-card {
+        padding: 20px;
+    }
+
+    .form-header h2 {
+        font-size: 1.4rem;
+    }
+
+    .social-btns {
+        flex-direction: column;
+    }
+
+    .btn.social {
+        width: 100%;
+    }
+}

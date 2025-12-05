@@ -1,0 +1,171 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Health Buddy</title>
+    <link rel="stylesheet" href="./global.css">
+    <link rel="stylesheet" href="./dashboard.css">
+</head>
+<body>
+    <div id="navbar-placeholder"></div>
+
+    <main class="container">
+
+        <section class="hero-section">
+            <div class="hero-content">
+                <h1 id="hero-greeting">Hai, Bintang!</h1>
+                <p class="hero-subtitle">Kenali kesehatan mentalmu hari ini</p>
+                <p class="hero-description">Mari kita jaga kesehatan mental dan fisik Anda dengan cara yang menyenangkan dan mudah.</p>
+            </div>
+            <div class="hero-right">
+                <img src="./assets/hero-illustration.png" alt="Health Buddy Illustration" class="hero-illustration">
+            </div>
+        </section>
+
+
+        <section class="tips-section">
+            <h2>Tips & Panduan Harian</h2>
+
+            <div class="accordion-item">
+                <button class="accordion-header">
+                    <span>💡 Mulai Hari dengan Mindfulness</span>
+                    <span class="accordion-icon">+</span>
+                </button>
+                <div class="accordion-content">
+                    <p>Ambil 5 menit di pagi hari untuk bermeditasi atau bernapas dalam-dalam. Ini membantu Anda memulai hari dengan pikiran yang jernih dan fokus. Mindfulness adalah praktik yang terbukti secara ilmiah dapat mengurangi stres, meningkatkan konsentrasi, dan memberikan Anda energi positif untuk menghadapi hari. Anda bisa menggunakan aplikasi meditasi, video YouTube, atau cukup duduk diam sambil fokus pada nafas Anda.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <button class="accordion-header">
+                    <span>🏃 Aktivitas Fisik Teratur</span>
+                    <span class="accordion-icon">+</span>
+                </button>
+                <div class="accordion-content">
+                    <p>Olahraga minimal 15 menit setiap hari dapat meningkatkan mood Anda secara signifikan. Aktivitas fisik melepaskan endorfin, hormon kebahagiaan alami tubuh. Pilih aktivitas yang menyenangkan, mulai dari jalan kaki, lari, yoga, berenang, bersepeda, atau apa pun yang membuat Anda senang bergerak. Tidak harus aktivitas berat atau membosankan - yang penting adalah konsistensi dan menikmati prosesnya. Mulai dari hal kecil dan tingkatkan secara bertahap sesuai kemampuan Anda.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <button class="accordion-header">
+                    <span>🌙 Tidur Berkualitas</span>
+                    <span class="accordion-icon">+</span>
+                </button>
+                <div class="accordion-content">
+                    <p>Usahakan tidur 7-8 jam setiap malam untuk kesehatan optimal. Tidur yang berkualitas adalah fondasi kesejahteraan mental dan fisik Anda. Kurang tidur dapat menyebabkan mood yang buruk, kesulitan konsentrasi, dan melemahnya sistem imun. Untuk tidur lebih baik, hindari layar 1 jam sebelum tidur, ciptakan ruangan yang gelap dan sejuk, dan pertahankan jadwal tidur yang konsisten setiap hari. Tidur yang cukup membantu tubuh dan pikiran Anda untuk recovery dan menghadapi tantangan baru setiap hari.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <button class="accordion-header">
+                    <span>🤝 Koneksi Sosial</span>
+                    <span class="accordion-icon">+</span>
+                </button>
+                <div class="accordion-content">
+                    <p>Habiskan waktu bersama orang-orang terkasih secara rutin. Interaksi sosial yang positif dan bermakna sangat penting untuk kesehatan mental dan emosional Anda. Berbagi cerita, tawa, dan pengalaman dengan keluarga dan teman dapat mengurangi kesepian, meningkatkan rasa memiliki, dan memberikan dukungan emosional yang berharga. Bahkan percakapan singkat atau video call dengan orang yang Anda sayangi dapat membuat perbedaan besar. Jangan ragu untuk menghubungi mereka dan menjaga hubungan Anda tetap sehat.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="welcome-intro">
+            <h2 id="welcome-message">Hai, 1!</h2>
+            <p class="app-description">
+                Gunakan panel ini untuk melacak mood, menyelesaikan tugas sehat harian, dan menyediakan ruang tenang untuk relaksasi.
+            </p>
+        </section>
+
+
+        <section class="stats-section">
+            <div class="stat-box">
+                <h3>Level Anda</h3>
+                <div id="user-level" class="user-level">
+                    <div class="level-badge">🌱 Novice</div>
+                    <div class="level-number">Level 1</div>
+                </div>
+                <div id="level-progress-bar" class="level-progress">
+                    <div class="progress-track">
+                        <div class="progress-fill" style="width: 0%"></div>
+                    </div>
+                    <div class="progress-text">50 poin lagi ke Level 2</div>
+                </div>
+            </div>
+            <div class="stat-box">
+                <h3>Total Poin</h3>
+                <div class="points-decoration">
+                    <svg class="decoration-star" viewBox="0 0 24 24" width="24" height="24">
+                        <path fill="currentColor" d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                    </svg>
+                    <p id="total-points" class="stat-value">0</p>
+                    <svg class="decoration-star" viewBox="0 0 24 24" width="24" height="24">
+                        <path fill="currentColor" d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                    </svg>
+                </div>
+                <p class="points-label">Poin Hari Ini</p>
+            </div>
+            <div class="stat-box">
+                <h3>Streak Harian</h3>
+                <p id="current-streak" class="stat-value">🔥 0</p>
+            </div>
+        </section>
+
+
+        <section class="mood-tracker">
+            <h2>Bagaimana Perasaanmu Hari Ini?</h2>
+            <p id="mood-message">Ayo, rekam mood kamu untuk hari ini!</p>
+            <div class="mood-buttons">
+                <button class="mood-btn" data-mood="sad">😟 Sedih</button>
+                <button class="mood-btn" data-mood="neutral">😐 Biasa Saja</button>
+                <button class="mood-btn" data-mood="happy">😊 Senang</button>
+                <button class="mood-btn" data-mood="great">😄 Sangat Bahagia</button>
+            </div>
+            <p class="info-message">Merekam mood hari ini memberimu +5 Poin.</p>
+        </section>
+
+
+        <section class="task-list">
+            <h2>Tugas Sehat Hari Ini</h2>
+            <p>Selesaikan tugas untuk mendapatkan poin dan melanjutkan *streak*!</p>
+
+            <div class="task-card">
+                <input type="checkbox" id="task1" data-task="minum-air" data-poin="10">
+                <label for="task1">
+                    Minum 8 Gelas Air
+                    <span>+10 Poin</span>
+                </label>
+            </div>
+
+            <div class="task-card">
+                <input type="checkbox" id="task2" data-task="olahraga" data-poin="20">
+                <label for="task2">
+                    Olahraga 15 Menit
+                    <span>+20 Poin</span>
+                </label>
+            </div>
+
+            <div class="task-card">
+                <input type="checkbox" id="task3" data-task="makan-buah" data-poin="15">
+                <label for="task3">
+                    Makan 1 Porsi Buah
+                    <span>+15 Poin</span>
+                </label>
+            </div>
+
+            <div class="task-card">
+                <input type="checkbox" id="task4" data-task="tidur-cukup" data-poin="10">
+                <label for="task4">
+                    Tidur Cukup (7-8 Jam)
+                    <span>+10 Poin</span>
+                </label>
+            </div>
+            <p class="info-message">Selesaikan semua tugas untuk mendapatkan bonus 50 Poin!</p>
+        </section>
+    </main>
+
+    <div id="footer-placeholder"></div>
+    <script src="./api.js"></script>
+    <script src="./app.js"></script>
+</body>
+</html>
+
